@@ -21,10 +21,12 @@ jobs:
       - name: Checkout docs
         uses: actions/checkout@v4
 
-      - name: Checkout CrossGL Translator source
+      - name: Checkout archived translator reference source
         uses: actions/checkout@v4
         with:
-          repository: CrossGL/CrossGL-Translator
+          repository: CrossGL/crosstl
+          # Keep the May 2026 API pages tied to the source they document.
+          ref: ed372698784bf265bd6d61508743064cf0e58200
           path: _external/CrossGL-Translator
 
       - name: Checkout Infrintia source

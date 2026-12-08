@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ language or 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title|striptags|e }} | CrossGL</title>
+    <link rel="canonical" href="{{ meta['moved-to']|e }}">
+    <meta http-equiv="refresh" content="0; url={{ meta['moved-to']|e }}">
+    <style>
+      body { max-width: 40rem; margin: 12vh auto; padding: 0 1.5rem; font: 1.1rem/1.6 system-ui, sans-serif; }
+      h1 { line-height: 1.15; }
+      .headerlink { display: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      {{ body }}
+      <p><a href="{{ meta['moved-to']|e }}">Continue to {{ title|striptags|e }}</a></p>
+    </main>
+  </body>
+</html>

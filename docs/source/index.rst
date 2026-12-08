@@ -1,13 +1,14 @@
-CrossGL Documentation
-=====================
+:moved-to: https://crossgl.net/crosstl/
 
-CrossGL documentation covers the language, translator, compiler, hosted
-services, SDKs, and related tooling that make up the CrossGL product family.
+CrossTL shader translator
+=========================
 
-Products are documented in isolated folders so each product team can work
-independently while publishing through the same site.
+The CrossTL overview introduces the translator and its supported targets.
+For command-line examples and language reference, browse the
+`CrossTL documentation <https://github.com/CrossGL/crosstl/tree/main/docs/source>`_.
 
 .. toctree::
+   :hidden:
    :maxdepth: 2
    :caption: Products
    :glob:
@@ -15,6 +16,7 @@ independently while publishing through the same site.
    products/*/index
 
 .. toctree::
+   :hidden:
    :maxdepth: 1
    :caption: Contributors
 
