@@ -98,6 +98,7 @@ myst_enable_extensions = [
 ]
 
 html_theme = "furo"
+templates_path = ["_templates"]
 html_title = "CrossGL Docs"
 html_static_path = ["_static"]
 html_css_files = ["crossgl.css", "custom.css"]
@@ -170,3 +171,12 @@ if enable_infrintia_autoapi:
         "*/venv/*",
         "*/worker_envs/*",
     ]
+
+
+def use_moved_page(app, pagename, templatename, context, doctree):
+    if (context.get("meta") or {}).get("moved-to"):
+        return "moved.html"
+
+
+def setup(app):
+    app.connect("html-page-context", use_moved_page)

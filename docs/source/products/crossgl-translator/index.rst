@@ -1,11 +1,14 @@
-CrossGL Translator
-==================
+:moved-to: https://github.com/CrossGL/crosstl/tree/main/docs/source
 
-CrossGL Translator is the Python package published as ``crosstl``. It parses
-CrossGL and supported shader languages, builds an intermediate AST, and emits
-target code for graphics, compute, and systems-language backends.
+CrossTL documentation
+=====================
+
+The translator's quickstart, language reference and porting guides now live
+alongside its source code. To try the published Python package, follow
+`Your first translation <https://crossgl.net/getting-started/>`_.
 
 .. toctree::
+   :hidden:
    :maxdepth: 2
 
    quickstart
